@@ -1,0 +1,88 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2112                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+10
+(
+    outlet_W
+    {
+        type            patch;
+        nFaces          3330;
+        startFace       177125617;
+    }
+    inlet_E
+    {
+        type            patch;
+        nFaces          3330;
+        startFace       177128947;
+    }
+    side_S
+    {
+        type            patch;
+        nFaces          21460;
+        startFace       177132277;
+    }
+    side_N
+    {
+        type            patch;
+        nFaces          21460;
+        startFace       177153737;
+    }
+    bottom_1
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          2922;
+        startFace       177175197;
+    }
+    bottom_2
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          771479;
+        startFace       177178119;
+    }
+    bottom_3
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1800;
+        startFace       177949598;
+    }
+    top
+    {
+        type            patch;
+        nFaces          52200;
+        startFace       177951398;
+    }
+    buildings
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1036897;
+        startFace       178003598;
+    }
+    upstream5100m
+    {
+        type            wall;
+        inGroups        1(wall);
+        nFaces          1833569;
+        startFace       179040495;
+    }
+)
+
+// ************************************************************************* //
